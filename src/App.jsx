@@ -4,8 +4,11 @@ import './App.css'
 export const App = () => {
  const [otp, setOtp] = useState("");
   const [timeLeft, setTimeLeft] = useState(null);
-
-
+  const generateOTP = () => {
+    setTimeLeft(5);
+       const newOTP = Math.floor(100000 + Math.random() * 900000);
+        setOtp(newOTP.toString());
+  }
   return (
     <div className='container'>
     <h1 id='otp-title'>
@@ -25,4 +28,4 @@ export const App = () => {
   
   }
 
-export default App
+export default App;
